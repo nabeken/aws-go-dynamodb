@@ -11,7 +11,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.26
 	github.com/aws/aws-sdk-go-v2/feature/dynamodb/expression v1.10.14
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.74.4
-	github.com/aws/smithy-go v1.28.13
+	github.com/aws/smithy-go v1.30.0
 	github.com/nabeken/aws-go-dynamodb v1.0.2
 	github.com/stretchr/testify v1.12.1
 )
