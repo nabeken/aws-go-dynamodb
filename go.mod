@@ -1,6 +1,6 @@
 module github.com/nabeken/aws-go-dynamodb/v2
 
-go 1.24
+go 1.25
 
 toolchain go1.27.5
 
@@ -11,7 +11,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.29
 	github.com/aws/aws-sdk-go-v2/feature/dynamodb/expression v1.10.17
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.75.1
-	github.com/aws/smithy-go v1.29.0
+	github.com/aws/smithy-go v1.31.2
 	github.com/nabeken/aws-go-dynamodb v1.0.2
 	github.com/stretchr/testify v1.12.1
 )
