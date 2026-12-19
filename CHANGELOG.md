@@ -1,5 +1,21 @@
 # Changelog
 
+## [2.1.7](https://github.com/nabeken/aws-go-dynamodb/compare/v2.1.6...v2.1.7) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#341](https://github.com/nabeken/aws-go-dynamodb/issues/341)) ([dfc7a00](https://github.com/nabeken/aws-go-dynamodb/commit/dfc7a001d74b64728769431bcc34f296692641fd))
+* **deps:** update aws-sdk-go-v2 monorepo ([#345](https://github.com/nabeken/aws-go-dynamodb/issues/345)) ([a1b7d46](https://github.com/nabeken/aws-go-dynamodb/commit/a1b7d466278f01ff80b9ecdce9773e1a90815db3))
+* **deps:** update aws-sdk-go-v2 monorepo ([#348](https://github.com/nabeken/aws-go-dynamodb/issues/348)) ([2163cfa](https://github.com/nabeken/aws-go-dynamodb/commit/2163cfa769b65a7e43fdb381337a31412baf7a01))
+* **deps:** update github-actions ([#346](https://github.com/nabeken/aws-go-dynamodb/issues/346)) ([ca983f6](https://github.com/nabeken/aws-go-dynamodb/commit/ca983f6d501b496f26027c480cbe410345fce9e8))
+* **deps:** update github-actions ([#352](https://github.com/nabeken/aws-go-dynamodb/issues/352)) ([fe78564](https://github.com/nabeken/aws-go-dynamodb/commit/fe78564ad9464f448d4717b25a5b11850b427a46))
+* **deps:** update go to v1.27.5 ([#347](https://github.com/nabeken/aws-go-dynamodb/issues/347)) ([d3346a2](https://github.com/nabeken/aws-go-dynamodb/commit/d3346a231b1413faef80c3d13567bc224954f1b5))
+* **deps:** update googleapis/release-please-action digest to 551209b ([#350](https://github.com/nabeken/aws-go-dynamodb/issues/350)) ([68c0335](https://github.com/nabeken/aws-go-dynamodb/commit/68c0335980a2e4d026acd583460197fbf54b0821))
+* **deps:** update module github.com/aws/smithy-go to v1.28.11 ([#342](https://github.com/nabeken/aws-go-dynamodb/issues/342)) ([5ae1732](https://github.com/nabeken/aws-go-dynamodb/commit/5ae1732b4be72530ce2361151354206cfa71409a))
+* **deps:** update module github.com/aws/smithy-go to v1.28.13 ([#344](https://github.com/nabeken/aws-go-dynamodb/issues/344)) ([a5a8859](https://github.com/nabeken/aws-go-dynamodb/commit/a5a88599b3d216f9f02d6c0e06283e0088ba3da5))
+* **deps:** update module github.com/aws/smithy-go to v1.31.2 ([#349](https://github.com/nabeken/aws-go-dynamodb/issues/349)) ([5d16361](https://github.com/nabeken/aws-go-dynamodb/commit/5d16361f4f4fda3743166352f9d47bbdfacccaf2))
+
 ## [2.1.6](https://github.com/nabeken/aws-go-dynamodb/compare/v2.1.5...v2.1.6) (2026-11-21)
 
 
